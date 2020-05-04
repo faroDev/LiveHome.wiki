@@ -78,7 +78,7 @@ Example:
 
 ## Icon System
 
-[Feather Icons](https://feathericons.com/) are a good option. Also Svelte have a [library](https://www.npmjs.com/package/svelte-feather-icons) where we can get them easily.
+[Feather Icons](https://feathericons.com/) are a good option.
 
 You can watch an example of the icons [here](https://feathericons.com/)
 
