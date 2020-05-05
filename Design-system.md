@@ -3,8 +3,12 @@
 ## Tipography
 
 - Font
-    - Family: [Monserrat](https://fonts.google.com/specimen/Montserrat)
+    - Family: [Muli](https://fonts.google.com/specimen/Muli)
+    - Size: `12px`
     - Size: `14px`
+    - Size: `16px`
+    - Size: `18px`
+    - Size: `22px`
     - Light: 300
     - Regular: 400
     - Medium: 500
@@ -15,27 +19,19 @@
 
 - Titles
 
-    - H1
-        - Size: `3rem`
-        - Letter Spacing: `-0.00833em`
-        - Line height: `1.167`
-        - Weight: 300
+    - Title
+        - Size: `22px`
+        - Weight: bold
+        - Color: #36344F
 
-    - H2
-        - Size: `2.5rem`
-        - Letter Spacing: `-0.00833em`
-        - Line height: `1.2`
-        - Weight: 300
-
-    - H3
-        - Size: `2rem`
-        - Letter Spacing: `0em`
-        - Line height: `1.167`
-        - Weight: 400
+    - Subtitle
+        - Size: `18`
+        - Weight: bold
+        - Color: #828191
 
 - Buttons
-    - Weight: Medium (500)
-    - Size: `0.875rem`
+    - Weight: Bold (500)
+    - Size: `14px`
     - Line height: `1.75`
     - Letter Spacing: `0.02857em`
     - Text Transform: Uppercase
@@ -43,37 +39,50 @@
 ## Colors
 
 - **Primary**
-    - Light: ![#516069](https://placehold.it/15/516069/000000?text=+) `#516069`
-    - Main: ![#263944](https://placehold.it/15/263944/000000?text=+) `#263944`
-    - Dark: ![#1a272f](https://placehold.it/15/1a272f/000000?text=+) `#1a272f`
-    - Text: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`
+    - ![#E9E4FC](https://placehold.it/15/E9E4FC/000000?text=+) `#E9E4FC`
+    - ![#9988CF](https://placehold.it/15/9988CF/000000?text=+) `#9988CF`
+    - ![#643FEA](https://placehold.it/15/643FEA/000000?text=+) `#643FEA`
+    - ![#4424A6](https://placehold.it/15/4424A6/000000?text=+) `#4424A6`
+
+- **Secondary**
+    - ![#D3D3D9](https://placehold.it/15/D3D3D9/000000?text=+) `#D3D3D9`
+    - ![#ADACB7](https://placehold.it/15/ADACB7/000000?text=+) `#ADACB7`
+    - ![#828191](https://placehold.it/15/828191/000000?text=+) `#828191`
+    - ![#5D5C71](https://placehold.it/15/5D5C71/000000?text=+) `#5D5C71`
+    - ![#36344F](https://placehold.it/15/36344F/000000?text=+) `#36344F`
+
+- **complementary**
+    - ![#FEEDED](https://placehold.it/15/FEEDED/000000?text=+) `#FEEDED`
+    - ![#F75C63](https://placehold.it/15/F75C63/000000?text=+) `#F75C63`
+    - ![#DAF6EF](https://placehold.it/15/DAF6EF/000000?text=+) `#DAF6EF`
+    - ![#2DCCA7](https://placehold.it/15/2DCCA7/000000?text=+) `#2DCCA7`
 
 - **Booleans**
-    - Error: ![#f44336](https://placehold.it/15/f44336/000000?text=+) `#f44336`
+    - Error: ![#F75C63](https://placehold.it/15/F75C63/000000?text=+) `#F75C63`
     - Error Text: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`
     - Warning: ![#ff9800](https://placehold.it/15/ff9800/000000?text=+) `#ff9800`
     - Warning Text: ![#111111](https://placehold.it/15/111111/000000?text=+) `#111111`
-    - Success: ![#4caf50](https://placehold.it/15/4caf50/000000?text=+) `#4caf50`
+    - Success: ![#2DCCA7](https://placehold.it/15/2DCCA7/000000?text=+) `#2DCCA7`
     - Success Text: ![#111111](https://placehold.it/15/111111/000000?text=+) `#111111`
 
 - **Backgrounds**
     - Default: ![#fafafa](https://placehold.it/15/fafafa/000000?text=+) `#fafafa`
-    - Card: ![#ffffff](https://placehold.it/15/ffffff/000000?text=+) `#ffffff`
 
 ## Spacing
 
-**Space Unit**: `8px`
+**Space Unit**: `4px`
 
-**Border Radius**: Space Unit / 2
+**Border Radius**: `4px`
 
 The margins and paddings of the components will be represented with the space unit.
 
 Example:
 
 ```
-1 unit: 8px
-2 units: 16px
-3 units: 24px
+1 unit: 4px
+2 unit: 8px
+3 units: 16px
+4 units: 24px
 ```
 
 ## Icon System
